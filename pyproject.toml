@@ -1,0 +1,10 @@
+[project]
+name = "uv-email"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "aws-cdk-lib>=2.236.0",
+    "constructs>=10.4.5",
+]

@@ -1,0 +1,36 @@
+{
+  "version": "48.0.0",
+  "files": {
+    "45676bc0aa25a769e79a44674f8b36874acf99f11789ea3a00c8f4c8cba02ca3": {
+      "displayName": "CsvUploadHandler/Code",
+      "source": {
+        "path": "asset.45676bc0aa25a769e79a44674f8b36874acf99f11789ea3a00c8f4c8cba02ca3",
+        "packaging": "zip"
+      },
+      "destinations": {
+        "068873314413-us-east-1-ff2c6b08": {
+          "bucketName": "cdk-hnb659fds-assets-068873314413-us-east-1",
+          "objectKey": "45676bc0aa25a769e79a44674f8b36874acf99f11789ea3a00c8f4c8cba02ca3.zip",
+          "region": "us-east-1",
+          "assumeRoleArn": "arn:${AWS::Partition}:iam::068873314413:role/cdk-hnb659fds-file-publishing-role-068873314413-us-east-1"
+        }
+      }
+    },
+    "6323f9b03b12695bd981329b2890db49a84aa94ba07e4fb5c73195401fce87f2": {
+      "displayName": "UvEmailStack Template",
+      "source": {
+        "path": "UvEmailStack.template.json",
+        "packaging": "file"
+      },
+      "destinations": {
+        "068873314413-us-east-1-f859c4e4": {
+          "bucketName": "cdk-hnb659fds-assets-068873314413-us-east-1",
+          "objectKey": "6323f9b03b12695bd981329b2890db49a84aa94ba07e4fb5c73195401fce87f2.json",
+          "region": "us-east-1",
+          "assumeRoleArn": "arn:${AWS::Partition}:iam::068873314413:role/cdk-hnb659fds-file-publishing-role-068873314413-us-east-1"
+        }
+      }
+    }
+  },
+  "dockerImages": {}
+}
