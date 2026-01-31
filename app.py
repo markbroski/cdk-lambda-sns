@@ -2,13 +2,13 @@
 
 import os
 from aws_cdk import App, Environment
-from uv_email_stack import UvEmailStack
+from infra.stacks.s3_to_email_stack import EmailNotificationStack
 
 app = App()
 
-UvEmailStack(
+EmailNotificationStack(
     app,
-    "UvEmailStack",
+    "EmailNoticationStack",
     env=Environment(
         account=os.environ["CDK_DEFAULT_ACCOUNT"],
         region=os.environ["CDK_DEFAULT_REGION"],

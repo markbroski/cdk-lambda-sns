@@ -1,28 +1,28 @@
 {
   "version": "48.0.0",
   "artifacts": {
-    "UvEmailStack.assets": {
+    "EmailNoticationStack.assets": {
       "type": "cdk:asset-manifest",
       "properties": {
-        "file": "UvEmailStack.assets.json",
+        "file": "EmailNoticationStack.assets.json",
         "requiresBootstrapStackVersion": 6,
         "bootstrapStackVersionSsmParameter": "/cdk-bootstrap/hnb659fds/version"
       }
     },
-    "UvEmailStack": {
+    "EmailNoticationStack": {
       "type": "aws:cloudformation:stack",
       "environment": "aws://068873314413/us-east-1",
       "properties": {
-        "templateFile": "UvEmailStack.template.json",
+        "templateFile": "EmailNoticationStack.template.json",
         "terminationProtection": false,
         "validateOnSynth": false,
         "assumeRoleArn": "arn:${AWS::Partition}:iam::068873314413:role/cdk-hnb659fds-deploy-role-068873314413-us-east-1",
         "cloudFormationExecutionRoleArn": "arn:${AWS::Partition}:iam::068873314413:role/cdk-hnb659fds-cfn-exec-role-068873314413-us-east-1",
-        "stackTemplateAssetObjectUrl": "s3://cdk-hnb659fds-assets-068873314413-us-east-1/6323f9b03b12695bd981329b2890db49a84aa94ba07e4fb5c73195401fce87f2.json",
+        "stackTemplateAssetObjectUrl": "s3://cdk-hnb659fds-assets-068873314413-us-east-1/a011eb587dd8682351b9b723b7ab29fc089cb4c81af6dac2d0f0a9b50a688dce.json",
         "requiresBootstrapStackVersion": 6,
         "bootstrapStackVersionSsmParameter": "/cdk-bootstrap/hnb659fds/version",
         "additionalDependencies": [
-          "UvEmailStack.assets"
+          "EmailNoticationStack.assets"
         ],
         "lookupRole": {
           "arn": "arn:${AWS::Partition}:iam::068873314413:role/cdk-hnb659fds-lookup-role-068873314413-us-east-1",
@@ -31,95 +31,95 @@
         }
       },
       "dependencies": [
-        "UvEmailStack.assets"
+        "EmailNoticationStack.assets"
       ],
       "metadata": {
-        "/UvEmailStack/UvEmailBucket/Resource": [
+        "/EmailNoticationStack/UvEmailBucket/Resource": [
           {
             "type": "aws:cdk:logicalId",
             "data": "UvEmailBucket63BB62AC"
           }
         ],
-        "/UvEmailStack/UvEmailBucket/Notifications/Resource": [
+        "/EmailNoticationStack/UvEmailBucket/Policy/Resource": [
           {
             "type": "aws:cdk:logicalId",
-            "data": "UvEmailBucketNotifications630EDA37"
+            "data": "UvEmailBucketPolicyAAB8D2D2"
           }
         ],
-        "/UvEmailStack/UvEmailBucket/AllowBucketNotificationsToUvEmailStackCsvUploadHandler5F5C8BDC": [
+        "/EmailNoticationStack/UvEmailBucket/AutoDeleteObjectsCustomResource/Default": [
           {
             "type": "aws:cdk:logicalId",
-            "data": "UvEmailBucketAllowBucketNotificationsToUvEmailStackCsvUploadHandler5F5C8BDCEF101F56"
+            "data": "UvEmailBucketAutoDeleteObjectsCustomResource8228DB66"
           }
         ],
-        "/UvEmailStack/CsvUploadEmailTopic/Resource": [
+        "/EmailNoticationStack/Custom::S3AutoDeleteObjectsCustomResourceProvider": [
+          {
+            "type": "aws:cdk:is-custom-resource-handler-customResourceProvider",
+            "data": true
+          }
+        ],
+        "/EmailNoticationStack/Custom::S3AutoDeleteObjectsCustomResourceProvider/Role": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "CustomS3AutoDeleteObjectsCustomResourceProviderRole3B1BD092"
+          }
+        ],
+        "/EmailNoticationStack/Custom::S3AutoDeleteObjectsCustomResourceProvider/Handler": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "CustomS3AutoDeleteObjectsCustomResourceProviderHandler9D90184F"
+          }
+        ],
+        "/EmailNoticationStack/CsvUploadEmailTopic/Resource": [
           {
             "type": "aws:cdk:logicalId",
             "data": "CsvUploadEmailTopic5BA051D1"
           }
         ],
-        "/UvEmailStack/CsvUploadEmailTopic/mark@mbroski.com/Resource": [
+        "/EmailNoticationStack/CsvUploadEmailTopic/mark@mbroski.com/Resource": [
           {
             "type": "aws:cdk:logicalId",
             "data": "CsvUploadEmailTopicmarkmbroskicom2F4B2D1C"
           }
         ],
-        "/UvEmailStack/CsvUploadHandler/ServiceRole/Resource": [
+        "/EmailNoticationStack/CsvUploadHandler/ServiceRole/Resource": [
           {
             "type": "aws:cdk:logicalId",
             "data": "CsvUploadHandlerServiceRole95749918"
           }
         ],
-        "/UvEmailStack/CsvUploadHandler/ServiceRole/DefaultPolicy/Resource": [
+        "/EmailNoticationStack/CsvUploadHandler/ServiceRole/DefaultPolicy/Resource": [
           {
             "type": "aws:cdk:logicalId",
             "data": "CsvUploadHandlerServiceRoleDefaultPolicy79894887"
           }
         ],
-        "/UvEmailStack/CsvUploadHandler/Resource": [
+        "/EmailNoticationStack/CsvUploadHandler/Resource": [
           {
             "type": "aws:cdk:logicalId",
             "data": "CsvUploadHandlerE58CB2C3"
           }
         ],
-        "/UvEmailStack/BucketNotificationsHandler050a0587b7544547bf325f094a3db834/Role/Resource": [
-          {
-            "type": "aws:cdk:logicalId",
-            "data": "BucketNotificationsHandler050a0587b7544547bf325f094a3db834RoleB6FB88EC"
-          }
-        ],
-        "/UvEmailStack/BucketNotificationsHandler050a0587b7544547bf325f094a3db834/Role/DefaultPolicy/Resource": [
-          {
-            "type": "aws:cdk:logicalId",
-            "data": "BucketNotificationsHandler050a0587b7544547bf325f094a3db834RoleDefaultPolicy2CF63D36"
-          }
-        ],
-        "/UvEmailStack/BucketNotificationsHandler050a0587b7544547bf325f094a3db834/Resource": [
-          {
-            "type": "aws:cdk:logicalId",
-            "data": "BucketNotificationsHandler050a0587b7544547bf325f094a3db8347ECC3691"
-          }
-        ],
-        "/UvEmailStack/CDKMetadata/Default": [
+        "/EmailNoticationStack/CDKMetadata/Default": [
           {
             "type": "aws:cdk:logicalId",
             "data": "CDKMetadata"
           }
         ],
-        "/UvEmailStack/BootstrapVersion": [
+        "/EmailNoticationStack/BootstrapVersion": [
           {
             "type": "aws:cdk:logicalId",
             "data": "BootstrapVersion"
           }
         ],
-        "/UvEmailStack/CheckBootstrapVersion": [
+        "/EmailNoticationStack/CheckBootstrapVersion": [
           {
             "type": "aws:cdk:logicalId",
             "data": "CheckBootstrapVersion"
           }
         ]
       },
-      "displayName": "UvEmailStack"
+      "displayName": "EmailNoticationStack"
     },
     "Tree": {
       "type": "cdk:tree",
