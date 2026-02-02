@@ -13,3 +13,8 @@ def se [name: string] {
 def pe [name: string] {
   fd -e py $name | fzf | hx $in
 }
+
+def cdk-destroy [] {
+  cdk destroy
+  aws logs describe-log-groups | from json | $in.logGroups.logGroupName | where { |lg| $lg  =~ Email } | each { aws logs delete-log-group --log-group-name $in }
+}

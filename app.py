@@ -8,7 +8,7 @@ app = App()
 
 EmailNotificationStack(
     app,
-    "EmailNoticationStack",
+    "EmailNotificationStack",
     env=Environment(
         account=os.environ["CDK_DEFAULT_ACCOUNT"],
         region=os.environ["CDK_DEFAULT_REGION"],
